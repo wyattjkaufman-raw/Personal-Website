@@ -30,7 +30,7 @@ export default function PhotographyPage() {
         </div>
         <div className="page-index">
           <span>Visual archive</span>
-          <span>Places · People · Details</span>
+          <span>Scroll for the gallery ↓</span>
         </div>
       </section>
 
@@ -39,7 +39,7 @@ export default function PhotographyPage() {
           <p className="mini-label">Selected frames</p>
           <h2 id="gallery-title">Photography helps me slow down and pay attention.</h2>
           <p>
-            This page is designed with enough space for images to lead. Add your photographs over time, then use captions only when a location, date, or short story adds something meaningful.
+            Photography gives me a way to document what feels distinctive about a place or moment. This collection will grow around three ideas: place, people, and detail.
           </p>
         </div>
 

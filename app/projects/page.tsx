@@ -19,7 +19,7 @@ export default function ProjectsPage() {
         </div>
         <div className="page-index">
           <span>Selected work</span>
-          <span>Networthy · Acridge · Speaker systems</span>
+          <span>Scroll to the work ↓</span>
         </div>
       </section>
 

@@ -59,7 +59,7 @@ export default function Home() {
           </div>
           <figure className="portrait-frame">
             <Image
-              src="/wyatt-portrait-crossed.png"
+              src="/wyatt-portrait-final.png"
               alt="Wyatt Kaufman smiling with his arms crossed in a dark suit"
               width={1024}
               height={1536}
