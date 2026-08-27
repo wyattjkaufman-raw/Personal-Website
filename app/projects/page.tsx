@@ -23,25 +23,51 @@ export default function ProjectsPage() {
         </div>
       </section>
 
-      <section className="project-case project-light" aria-labelledby="networthy-title">
+      <section className="project-case project-light networthy-section" aria-labelledby="networthy-title">
         <div className="case-index"><span>Project 01</span><p>Networthy</p></div>
-        <div className="case-layout">
+        <div className="case-layout networthy-layout">
           <div className="case-copy">
-            <p className="mini-label">Case study framework</p>
+            <p className="mini-label">Live digital product</p>
             <h2 id="networthy-title">Networthy</h2>
             <p className="case-lead">
-              An overview of Networthy, including the idea, my involvement, the planning process, and what I learned along the way.
+              Financial planning tools designed to make complicated decisions feel clear, practical, and human.
+            </p>
+            <p className="case-description">
+              Networthy starts with what someone wants their money to make possible, then pairs that goal with transparent assumptions and useful numbers. The live site includes planning guidance and six free calculators that run privately in the browser.
             </p>
             <div className="case-facts">
-              <div><span>Overview</span><p>Add the purpose and context</p></div>
-              <div><span>My role</span><p>Add your responsibilities</p></div>
-              <div><span>Process</span><p>Add planning and development notes</p></div>
-              <div><span>Reflection</span><p>Add outcomes and lessons learned</p></div>
+              <div><span>Purpose</span><p>Make financial planning easier to understand and act on</p></div>
+              <div><span>Experience</span><p>Guided education, scenario modeling, and private calculators</p></div>
+              <div><span>Principle</span><p>Show the assumptions instead of hiding the difficult parts</p></div>
+              <div><span>Status</span><p>Live at networthy.work</p></div>
             </div>
+            <a className="project-link" href="https://networthy.work" target="_blank" rel="noreferrer">
+              Open the full Networthy site <span aria-hidden="true">↗</span>
+            </a>
           </div>
-          <div className="project-canvas networthy-canvas" aria-label="Reserved visual area for Networthy">
-            <span>Networthy visual / website / planning</span>
-            <i /><i /><i />
+
+          <div className="embedded-site" aria-label="Interactive preview of the Networthy website">
+            <div className="embedded-site-label">
+              <span>Interactive project preview</span>
+              <p>You are viewing this inside wyattkaufman.com</p>
+            </div>
+            <div className="browser-frame">
+              <div className="browser-toolbar" aria-hidden="true">
+                <div className="browser-dots"><i /><i /><i /></div>
+                <div className="browser-address"><span className="browser-lock">◆</span> networthy.work</div>
+                <span className="browser-live">Live site</span>
+              </div>
+              <iframe
+                src="https://networthy.work"
+                title="Networthy live website preview"
+                loading="lazy"
+                sandbox="allow-forms allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"
+                referrerPolicy="strict-origin-when-cross-origin"
+              />
+            </div>
+            <p className="embedded-site-note">
+              Scroll and explore inside the window. Networthy remains a separate live website; Wyatt Kaufman’s navigation stays above.
+            </p>
           </div>
         </div>
       </section>
