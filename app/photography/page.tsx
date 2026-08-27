@@ -71,7 +71,7 @@ const collections: Collection[] = [
     title: "Portraits",
     note: "Natural light, a strong sense of place, and enough room for personality to come through.",
     images: [
-      { src: "/photography/wyatt-kaufman-portrait.jpg", alt: "Wyatt Kaufman in a navy suit outdoors", caption: "Wyatt", width: 1466, height: 2200 },
+      { src: "/photography/wyatt-kaufman-portrait.jpg", alt: "Man with glasses wearing a navy suit outdoors", caption: "Headshot", width: 1466, height: 2200 },
       { src: "/photography/golden-field-portrait.jpg", alt: "Young woman seated beneath a tree in golden evening light", caption: "Under the tree", width: 2200, height: 1466 },
       { src: "/photography/golden-hour-field-portrait.jpg", alt: "Young woman in a white dress standing in a sunlit field", caption: "Golden field", width: 1466, height: 2200 },
       { src: "/photography/lighthouse-portrait-dance.jpg", alt: "Two friends dancing in front of a lighthouse at sunset", caption: "Lighthouse dance", width: 1467, height: 2200 },
@@ -128,22 +128,6 @@ export default function PhotographyPage() {
             ))}
           </nav>
         </div>
-      </section>
-
-      <section className="archive-travel-lead" aria-labelledby="travel-lead-title">
-        <header>
-          <p className="portfolio-kicker">Travel studies</p>
-          <h2 id="travel-lead-title">Found along the way.</h2>
-          <a href="#travel">View the series <span>↓</span></a>
-        </header>
-        <figure>
-          <Image src="/photography/coastal-vans.jpg" alt="Two white camper vans parked beneath coastal hills" fill sizes="(max-width: 820px) 100vw, 64vw" />
-          <figcaption>Coastal study</figcaption>
-        </figure>
-        <figure>
-          <Image src="/photography/bicycle-above-the-hills.jpg" alt="A bicycle balanced above a hillside beneath an open sky" fill sizes="(max-width: 820px) 100vw, 36vw" />
-          <figcaption>Bicycle above the hills</figcaption>
-        </figure>
       </section>
 
       {collections.map((collection) => (

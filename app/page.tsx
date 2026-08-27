@@ -153,14 +153,19 @@ export default function Home() {
           Whether you’d like to discuss an opportunity, a project, economics, AI, photography, or a shared interest, I’d be glad to hear from you.
         </p>
         <div className="contact-grid">
-          <div className="contact-option">
+          <a className="contact-option" href="mailto:wyattjkaufman@gmail.com">
             <span>01 / Email</span>
-            <p>Add your preferred email address</p>
-          </div>
-          <div className="contact-option">
+            <p>wyattjkaufman@gmail.com</p>
+          </a>
+          <a
+            className="contact-option"
+            href="https://www.linkedin.com/in/wyattkaufman"
+            target="_blank"
+            rel="noreferrer"
+          >
             <span>02 / LinkedIn</span>
-            <p>Add your LinkedIn profile</p>
-          </div>
+            <p>linkedin.com/in/wyattkaufman</p>
+          </a>
           <div className="contact-option">
             <span>03 / University</span>
             <p>University of Washington</p>
