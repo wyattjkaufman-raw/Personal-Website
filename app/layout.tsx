@@ -16,7 +16,7 @@ export async function generateMetadata(): Promise<Metadata> {
   const requestHeaders = await headers();
   const host = requestHeaders.get("x-forwarded-host") ?? requestHeaders.get("host") ?? "localhost:3000";
   const protocol = requestHeaders.get("x-forwarded-proto") ?? (host.startsWith("localhost") ? "http" : "https");
-  const imageUrl = protocol + "://" + host + "/og.png";
+  const imageUrl = protocol + "://" + host + "/og-v2.png";
   const title = "Wyatt Kaufman — Economics, AI & Photography";
   const description = "University of Washington student exploring economics, artificial intelligence, projects, and photography.";
 
@@ -27,7 +27,7 @@ export async function generateMetadata(): Promise<Metadata> {
       title,
       description,
       type: "website",
-      images: [{ url: imageUrl, width: 1200, height: 630, alt: "Wyatt Kaufman — UW student exploring economics, AI, and photography" }],
+      images: [{ url: imageUrl, width: 1200, height: 630, alt: "Wyatt Kaufman — economics, AI, and photography" }],
     },
     twitter: { card: "summary_large_image", title, description, images: [imageUrl] },
   };
