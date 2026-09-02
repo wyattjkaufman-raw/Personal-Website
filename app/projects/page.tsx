@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { SiteFooter, SiteHeader } from "../components/SiteChrome";
 
 export const metadata: Metadata = {
@@ -72,31 +73,8 @@ export default function ProjectsPage() {
         </div>
       </section>
 
-      <section className="project-case project-blue" aria-labelledby="acridge-title">
-        <div className="case-index"><span>Project 02</span><p>Acridge</p></div>
-        <div className="case-layout reverse">
-          <div className="case-copy">
-            <p className="mini-label">Case study framework</p>
-            <h2 id="acridge-title">Acridge</h2>
-            <p className="case-lead">
-              A closer look at my work connected to Acridge, with space for the context, responsibilities, process, and takeaways.
-            </p>
-            <div className="case-facts">
-              <div><span>Context</span><p>Add the project background</p></div>
-              <div><span>Contribution</span><p>Add what you worked on</p></div>
-              <div><span>In progress</span><p>Add work samples and notes</p></div>
-              <div><span>Takeaways</span><p>Add what the experience taught you</p></div>
-            </div>
-          </div>
-          <div className="project-canvas acridge-canvas" aria-label="Reserved visual area for Acridge">
-            <span>Acridge visual / documents / process</span>
-            <i /><i />
-          </div>
-        </div>
-      </section>
-
       <section className="speaker-section" aria-labelledby="speaker-title">
-        <div className="case-index light"><span>Interest 03</span><p>Speaker systems</p></div>
+        <div className="case-index light"><span>Interest 02</span><p>Speaker systems</p></div>
         <div className="speaker-layout">
           <div className="speaker-copy">
             <p className="mini-label">Hands-on learning</p>
@@ -108,19 +86,19 @@ export default function ProjectsPage() {
               <span>Equipment selection</span><span>Room &amp; placement</span><span>Signal path</span><span>Tuning &amp; listening</span>
             </div>
           </div>
-          <div className="speaker-visual" aria-label="Reserved area for speaker system photographs and setup diagrams">
+          <div className="speaker-visual" aria-label="Abstract diagram representing a speaker and radiating sound waves">
             <div className="speaker-unit"><i /><i /><i /></div>
             <div className="sound-lines"><i /><i /><i /></div>
-            <p>Add setup photo / equipment / diagram</p>
+            <p>Signal · placement · tuning</p>
           </div>
         </div>
       </section>
 
       <section className="idea-section" aria-labelledby="ideas-title">
-        <div className="section-kicker"><span>04</span><p>Interest notebook</p></div>
+        <div className="section-kicker"><span>03</span><p>Interest notebook</p></div>
         <div className="idea-heading">
           <h2 id="ideas-title">Questions worth<br /><em>following.</em></h2>
-          <p>A place for developing interests, experiments, and work that is not finished yet.</p>
+          <p>Questions and themes I continue returning to through study, projects, and creative work.</p>
         </div>
         <div className="idea-cards">
           <article><span>01</span><h3>Economics &amp; decisions</h3><p>Questions about incentives, behavior, markets, and the systems behind everyday choices.</p></article>
@@ -132,7 +110,7 @@ export default function ProjectsPage() {
       <section className="project-contact">
         <p>Have an opportunity or shared interest?</p>
         <h2>Let’s talk.</h2>
-        <a className="button button-light" href="/#contact">Contact me <span>↗</span></a>
+        <Link className="button button-light" href="/#contact">Contact me <span>↗</span></Link>
       </section>
 
       <SiteFooter />

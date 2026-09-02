@@ -131,7 +131,7 @@ export default function Home() {
             <div className="pathway-art project-art" aria-hidden="true"><i /><i /><i /></div>
             <div>
               <h3>Projects</h3>
-              <p>Networthy—with a live interactive preview—Acridge, speaker systems, and the thinking behind what I build.</p>
+              <p>Networthy—with a live interactive preview—speaker systems, and the thinking behind what I build.</p>
             </div>
           </a>
           <a className="pathway-card pathway-photography" href="/photography">

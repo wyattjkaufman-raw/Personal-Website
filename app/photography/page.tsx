@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Image from "next/image";
+import Link from "next/link";
 import { SiteFooter, SiteHeader } from "../components/SiteChrome";
 
 export const metadata: Metadata = {
@@ -158,7 +159,7 @@ export default function PhotographyPage() {
       <section className="archive-contact">
         <p className="portfolio-kicker">Available for select assignments</p>
         <h2>Have a story worth photographing?</h2>
-        <a className="button button-light" href="/#contact">Start a conversation <span>↗</span></a>
+        <Link className="button button-light" href="/#contact">Start a conversation <span>↗</span></Link>
       </section>
 
       <SiteFooter />
