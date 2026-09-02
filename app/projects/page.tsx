@@ -1,5 +1,5 @@
+/* eslint-disable @next/next/no-html-link-for-pages */
 import type { Metadata } from "next";
-import Link from "next/link";
 import { SiteFooter, SiteHeader } from "../components/SiteChrome";
 
 export const metadata: Metadata = {
@@ -110,7 +110,7 @@ export default function ProjectsPage() {
       <section className="project-contact">
         <p>Have an opportunity or shared interest?</p>
         <h2>Let’s talk.</h2>
-        <Link className="button button-light" href="/#contact">Contact me <span>↗</span></Link>
+        <a className="button button-light" href="/#contact">Contact me <span>↗</span></a>
       </section>
 
       <SiteFooter />

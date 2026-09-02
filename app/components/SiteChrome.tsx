@@ -1,4 +1,4 @@
-import Link from "next/link";
+/* eslint-disable @next/next/no-html-link-for-pages */
 
 type HeaderProps = {
   active?: "photography" | "projects";
@@ -7,15 +7,15 @@ type HeaderProps = {
 export function SiteHeader({ active }: HeaderProps) {
   return (
     <header className="site-header">
-      <Link className="wordmark" href="/" aria-label="Wyatt Kaufman, home">
+      <a className="wordmark" href="/" aria-label="Wyatt Kaufman, home">
         <span>WK</span>
         <strong>Wyatt Kaufman</strong>
-      </Link>
+      </a>
       <nav aria-label="Main navigation">
-        <Link href="/#about">About</Link>
-        <Link className={active === "photography" ? "is-active" : undefined} href="/photography">Photography</Link>
-        <Link className={active === "projects" ? "is-active" : undefined} href="/projects">Projects</Link>
-        <Link className="nav-contact" href="/#contact">Contact</Link>
+        <a href="/#about">About</a>
+        <a className={active === "photography" ? "is-active" : undefined} href="/photography">Photography</a>
+        <a className={active === "projects" ? "is-active" : undefined} href="/projects">Projects</a>
+        <a className="nav-contact" href="/#contact">Contact</a>
       </nav>
     </header>
   );
@@ -24,7 +24,7 @@ export function SiteHeader({ active }: HeaderProps) {
 export function SiteFooter() {
   return (
     <footer>
-      <Link className="wordmark footer-mark" href="/"><span>WK</span><strong>Wyatt Kaufman</strong></Link>
+      <a className="wordmark footer-mark" href="/"><span>WK</span><strong>Wyatt Kaufman</strong></a>
       <p>Economics · Artificial Intelligence · Photography</p>
       <a href="#top">Back to top ↑</a>
     </footer>
