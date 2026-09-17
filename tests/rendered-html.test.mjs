@@ -37,6 +37,12 @@ test("server-renders the finished portfolio homepage", async () => {
   assert.match(html, /wyattjkaufman@gmail\.com/);
   assert.match(html, /linkedin\.com\/in\/wyattkaufman/);
   assert.doesNotMatch(html, /coming soon|placeholder|add your|insert/i);
+  assert.match(html, /href="\/#top">Home<\/a>/);
+  assert.match(html, /href="\/#top" aria-label="Wyatt Kaufman, home"/);
+  for (const section of ["top", "about", "contact"]) {
+    assert.equal([...html.matchAll(new RegExp(`id="${section}"`, "g"))].length, 1);
+    assert.match(html, new RegExp(`href="/#${section}"`));
+  }
 });
 
 test("server-renders complete projects without the Abridge section", async () => {

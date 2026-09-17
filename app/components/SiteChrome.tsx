@@ -7,11 +7,12 @@ type HeaderProps = {
 export function SiteHeader({ active }: HeaderProps) {
   return (
     <header className="site-header">
-      <a className="wordmark" href="/" aria-label="Wyatt Kaufman, home">
+      <a className="wordmark" href="/#top" aria-label="Wyatt Kaufman, home">
         <span>WK</span>
         <strong>Wyatt Kaufman</strong>
       </a>
       <nav aria-label="Main navigation">
+        <a href="/#top">Home</a>
         <a href="/#about">About</a>
         <a className={active === "photography" ? "is-active" : undefined} href="/photography">Photography</a>
         <a className={active === "projects" ? "is-active" : undefined} href="/projects">Projects</a>
@@ -24,7 +25,7 @@ export function SiteHeader({ active }: HeaderProps) {
 export function SiteFooter() {
   return (
     <footer>
-      <a className="wordmark footer-mark" href="/"><span>WK</span><strong>Wyatt Kaufman</strong></a>
+      <a className="wordmark footer-mark" href="/#top"><span>WK</span><strong>Wyatt Kaufman</strong></a>
       <p>Economics · Artificial Intelligence · Photography</p>
       <a href="#top">Back to top ↑</a>
     </footer>

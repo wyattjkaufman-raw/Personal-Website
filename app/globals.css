@@ -16,7 +16,9 @@
 }
 
 * { box-sizing: border-box; }
-html { scroll-behavior: smooth; scroll-padding-top: 74px; -webkit-text-size-adjust: 100%; }
+/* Native hash navigation and router history restoration must settle immediately,
+   rather than starting competing smooth-scroll animations. */
+html { scroll-behavior: auto; scroll-padding-top: 74px; -webkit-text-size-adjust: 100%; }
 body {
   margin: 0;
   background: var(--white);
