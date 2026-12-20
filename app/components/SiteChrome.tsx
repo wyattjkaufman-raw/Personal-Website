@@ -1,22 +1,18 @@
 /* eslint-disable @next/next/no-html-link-for-pages */
 
-type HeaderProps = {
-  active?: "photography" | "projects";
-};
+const linkedin = "https://www.linkedin.com/in/wyattkaufman";
+const email = "wyattjkaufman@gmail.com";
 
-export function SiteHeader({ active }: HeaderProps) {
+export function SiteHeader({ active }: { active?: "photography" | "projects" }) {
   return (
     <header className="site-header">
-      <a className="wordmark" href="/#top" aria-label="Wyatt Kaufman, home">
-        <span>WK</span>
-        <strong>Wyatt Kaufman</strong>
-      </a>
-      <nav aria-label="Main navigation">
-        <a href="/#top">Home</a>
+      <a className="skip" href="#content">Skip to content</a>
+      <a className="home-link micro" href="/#top" aria-label="Wyatt Kaufman, home">Home</a>
+      <nav className="main-nav micro" aria-label="Main">
         <a href="/#about">About</a>
-        <a className={active === "photography" ? "is-active" : undefined} href="/photography">Photography</a>
-        <a className={active === "projects" ? "is-active" : undefined} href="/projects">Projects</a>
-        <a className="nav-contact" href="/#contact">Contact</a>
+        <a href="/projects" aria-current={active === "projects" ? "page" : undefined}>Projects</a>
+        <a href="/photography" aria-current={active === "photography" ? "page" : undefined}>Photography</a>
+        <a href="/#contact">Contact</a>
       </nav>
     </header>
   );
@@ -24,10 +20,20 @@ export function SiteHeader({ active }: HeaderProps) {
 
 export function SiteFooter() {
   return (
-    <footer>
-      <a className="wordmark footer-mark" href="/#top"><span>WK</span><strong>Wyatt Kaufman</strong></a>
-      <p>Economics · Artificial Intelligence · Photography</p>
-      <a href="#top">Back to top ↑</a>
+    <footer id="contact">
+      <div className="shell content-width">
+        <div className="contact">
+          <h2>Get in touch</h2>
+          <div>
+            <a href={`mailto:${email}`}>{email}</a>
+            <a href={linkedin} target="_blank" rel="noreferrer">LinkedIn</a>
+          </div>
+        </div>
+        <div className="endline">
+          <span>© Wyatt Kaufman</span>
+          <a className="micro" href="#top">Back to top</a>
+        </div>
+      </div>
     </footer>
   );
 }

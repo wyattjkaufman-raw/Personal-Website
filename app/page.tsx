@@ -1,183 +1,72 @@
 import Image from "next/image";
+import { Peaks } from "./components/Peaks";
 import { SiteFooter, SiteHeader } from "./components/SiteChrome";
 
-const currentItems = [
-  { label: "Studying", value: "Economics and related coursework at the University of Washington" },
-  { label: "Exploring", value: "How AI is changing the way people learn, work, and make decisions" },
-  { label: "Creating", value: "Personal projects and photography" },
-  { label: "Interested in", value: "Technology, sound systems, planning, and practical problem solving" },
-];
-
-const focusAreas = [
-  {
-    number: "01",
-    title: "Economics",
-    subtitle: "Systems & incentives",
-    text: "Understanding how incentives, institutions, and individual decisions shape outcomes.",
-  },
-  {
-    number: "02",
-    title: "Artificial Intelligence",
-    subtitle: "Tools & possibility",
-    text: "Learning how emerging AI tools can expand what people understand, create, and accomplish.",
-  },
-  {
-    number: "03",
-    title: "Photography",
-    subtitle: "Observation & story",
-    text: "Using a camera to notice details, document places, and see familiar things more carefully.",
-  },
+const highlights = [
+  ["uw-football", "uw-goal-line-run", "UW Football"],
+  ["travel", "space-needle-seaplane", "Travel & Street"],
+  ["selected", "blue-angels-jet", "Blue Angels jet, selected photographs"],
+  ["commissioned", "porsche-track-pan", "Motion & Commissioned"],
 ];
 
 export default function Home() {
   return (
-    <main>
+    <div id="top">
       <SiteHeader />
-
-      <section className="hero" id="top" aria-labelledby="hero-title">
-        <div className="hero-copy">
-          <p className="eyebrow"><span /> University of Washington student</p>
-          <h1 id="hero-title">Exploring economics, AI, and the ideas shaping our future.</h1>
-          <p className="hero-intro">
-            I’m Wyatt Kaufman, a University of Washington student with a strong interest in economics and artificial intelligence. I also pursue photography as a way to observe and better understand the world around me.
-          </p>
-          <div className="hero-actions">
-            <a className="button button-light" href="/projects">View my projects <span>↗</span></a>
-            <a className="text-link" href="/photography">Explore photography <span>↗</span></a>
-          </div>
-          <div className="hero-note" aria-hidden="true">
-            <span>Focus</span>
-            <p>Economics · Artificial Intelligence<br />Photography · Technology</p>
-          </div>
-        </div>
-
-        <div className="hero-visual">
-          <div className="hero-color-block" aria-hidden="true" />
-          <div className="hero-outline" aria-hidden="true" />
-          <div className="dot-field" aria-hidden="true">
-            {Array.from({ length: 20 }).map((_, index) => <i key={index} />)}
-          </div>
-          <figure className="portrait-frame">
-            <Image
-              src="/wyatt-portrait-final.png"
-              alt="Wyatt Kaufman smiling with his arms crossed in a dark suit"
-              width={1024}
-              height={1536}
-              priority
-              sizes="(max-width: 800px) 88vw, 46vw"
-            />
-            <figcaption><span>Wyatt Kaufman</span><span>UW Student</span></figcaption>
-          </figure>
-          <p className="side-note">University of Washington · Seattle</p>
-        </div>
-      </section>
-
-      <section className="section about" id="about" aria-labelledby="about-title">
-        <div className="section-kicker"><span>01</span><p>About me</p></div>
-        <div className="section-heading about-heading">
-          <h2 id="about-title">Curious by nature.<br /><em>Analytical in practice.</em></h2>
-          <p>
-            I’m drawn to questions about how systems work, how technology changes them, and how thoughtful ideas become useful in the real world.
-          </p>
-        </div>
-
-        <div className="about-grid">
-          <div className="about-story">
-            <p className="large-copy">
-              I’m a University of Washington student interested in the intersection of economics, emerging technology, and real-world problem solving.
-            </p>
-            <p>
-              I enjoy learning through both study and hands-on work—whether that means examining economic incentives, exploring a new application of AI, developing a project, configuring a speaker system, or heading out with a camera.
-            </p>
-            <div className="values" aria-label="Personal qualities">
-              <span>Curiosity</span><span>Analysis</span><span>Creativity</span><span>Follow-through</span>
+      <main id="content">
+        <section className="hero shell" aria-labelledby="hero-title">
+          <div className="introduction">
+            <div>
+              <h1 id="hero-title">Wyatt <span>Kaufman</span></h1>
+              <p>I study economics at the University of Washington. I build software and run a photography business in Seattle.</p>
+              <a href="/projects" className="button micro">View projects</a>
             </div>
+            <a href="#about" className="explore micro">About me</a>
           </div>
+          <Peaks />
+        </section>
 
-          <aside className="currently" aria-labelledby="currently-title">
-            <div className="card-heading">
-              <p id="currently-title">Currently…</p>
-              <span>Areas of focus</span>
+        <section className="about light" id="about" aria-labelledby="about-title">
+          <div className="shell bio content-width">
+            <div className="story">
+              <h2 id="about-title">About me</h2>
+              <p className="lead">I started MediaByWyatt in 2024. Since then, I’ve photographed <a href="/photography#commissioned">Porsches at Oulton Park</a> and spent a season on the sidelines with <a href="/photography#uw-football">UW Football</a>.</p>
+              <p>Running a business made economics personal for me. When I quote a shoot, I have to price the time I’ll spend editing, too. And if I raise my rates, how many bookings can I afford to lose?</p>
+              <p>I like building tools to work through those questions. My latest project, <a href="/projects#strana">Strana</a>, lets business owners test an idea with a consultant and come back later to see how close their forecast was.</p>
             </div>
-            {currentItems.map((item) => (
-              <div className="current-row" key={item.label}>
-                <span>{item.label}</span>
-                <p>{item.value}</p>
+            <section className="currently offset" aria-labelledby="current-title">
+              <div className="current-header">
+                <h3 id="current-title">Currently</h3>
+                <Image className="portrait" src="/portraits/smile.webp" alt="Wyatt Kaufman smiling in a charcoal suit and navy tie"
+                  width={1728} height={2304} loading="eager" unoptimized />
               </div>
-            ))}
-          </aside>
-        </div>
-
-        <div className="focus-grid" aria-label="Primary interests">
-          {focusAreas.map((area) => (
-            <article className="focus-card" key={area.number}>
-              <div><span>{area.number}</span><p>{area.subtitle}</p></div>
-              <h3>{area.title}</h3>
-              <p>{area.text}</p>
-            </article>
-          ))}
-        </div>
-      </section>
-
-      <section className="pathways" aria-labelledby="pathways-title">
-        <div className="section-kicker"><span>02</span><p>Explore</p></div>
-        <div className="pathways-intro">
-          <h2 id="pathways-title">Two sides of how<br />I <em>learn and create.</em></h2>
-          <p>Explore the work in depth on dedicated pages with more room for projects, process, and photographs.</p>
-        </div>
-        <div className="pathway-grid">
-          <a className="pathway-card pathway-projects" href="/projects">
-            <div className="pathway-top"><span>Selected work</span><span>01 ↗</span></div>
-            <div className="pathway-art project-art" aria-hidden="true"><i /><i /><i /></div>
-            <div>
-              <h3>Projects</h3>
-              <p>Networthy—with a live interactive preview—speaker systems, and the thinking behind what I build.</p>
-            </div>
-          </a>
-          <a className="pathway-card pathway-photography" href="/photography">
-            <div className="pathway-top"><span>Visual collection</span><span>02 ↗</span></div>
-            <div className="pathway-art photo-art" aria-hidden="true"><i /><i /></div>
-            <div>
-              <h3>Photography</h3>
-              <p>Places, people, and small details seen through my lens.</p>
-            </div>
-          </a>
-        </div>
-      </section>
-
-      <section className="contact" id="contact" aria-labelledby="contact-title">
-        <div className="contact-number">03</div>
-        <p className="eyebrow"><span /> Contact</p>
-        <h2 id="contact-title">Let’s connect.</h2>
-        <p className="contact-intro">
-          Whether you’d like to discuss an opportunity, a project, economics, AI, photography, or a shared interest, I’d be glad to hear from you.
-        </p>
-        <div className="contact-grid">
-          <a className="contact-option" href="mailto:wyattjkaufman@gmail.com">
-            <span>01 / Email</span>
-            <p>wyattjkaufman@gmail.com</p>
-          </a>
-          <a
-            className="contact-option"
-            href="https://www.linkedin.com/in/wyattkaufman"
-            target="_blank"
-            rel="noreferrer"
-          >
-            <span>02 / LinkedIn</span>
-            <p>linkedin.com/in/wyattkaufman</p>
-          </a>
-          <div className="contact-option">
-            <span>03 / University</span>
-            <p>University of Washington</p>
+              <dl>
+                <div><dt>Studying</dt><dd>Economics at the University of Washington</dd></div>
+                <div><dt>Consulting</dt><dd>Montlake Consulting Group</dd></div>
+                <div><dt>Building</dt><dd><a href="/projects#strana">Strana</a> and <a href="/projects#networthy">Networthy</a></dd></div>
+                <div><dt>Off campus</dt><dd>Cycling, photography and hi-fi audio</dd></div>
+              </dl>
+            </section>
           </div>
-        </div>
-        <div className="availability">
-          <span className="status-dot" />
-          <p>Seattle, Washington · Open to thoughtful opportunities and conversations</p>
-        </div>
-      </section>
+        </section>
 
+        <section className="photo-strip light" aria-labelledby="photo-title">
+          <div className="shell content-width">
+            <div className="section-title">
+              <h2 id="photo-title">Photography</h2>
+              <a className="action" href="/photography">View gallery</a>
+            </div>
+            <div className="highlights">
+              {highlights.map(([collection, photo, label]) => (
+                <a href={`/photography#${collection}`} key={photo} aria-label={label}>
+                  <Image src={`/thumbs/${photo}.webp`} width={600} height={400} loading="eager" unoptimized alt="" />
+                </a>
+              ))}
+            </div>
+          </div>
+        </section>
+      </main>
       <SiteFooter />
-    </main>
+    </div>
   );
 }
